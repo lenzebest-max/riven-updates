@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 03:42:56 +0000
+Date: Wed, 23 Dec 2026 06:23:14 +0000
 Description: RIVEN Linux packages
 Label: RIVEN
 Origin: RIVEN
 Suite: stable
 MD5Sum:
- 1b67fa260f173da87dcaed08d9ff2275            13033 main/binary-amd64/Packages
- 5b9da2a23dda947d88c49d19dbd1aa43             4940 main/binary-amd64/Packages.xz
+ adf1e847bb45c5c65305e3a0db6bd6af            25688 main/binary-amd64/Packages
+ 3cb5a37ecbf12a371628922dc788e7ad             6864 main/binary-amd64/Packages.xz
 SHA1:
- 63b6cac2ed0d65095b490bafb3c6985b6703257c            13033 main/binary-amd64/Packages
- 91a05c06286963b37400fb8d09482d3ab5e17cf6             4940 main/binary-amd64/Packages.xz
+ 9ebd1980abbec46b04226584f23e3ad12c85dd0a            25688 main/binary-amd64/Packages
+ 6b021bb12084d786b71efa7510ae91d9b63f44a3             6864 main/binary-amd64/Packages.xz
 SHA256:
- 0bd37ea50989c645954b35a34218793a25d1af9492493a50916061fdc0724afa            13033 main/binary-amd64/Packages
- a10caee717b04751c290fb6f39c66a179671a0a69b8ec7cfb85d94f4cfc58261             4940 main/binary-amd64/Packages.xz
+ fbe32b8af5114e9b89f69c55be707bcc1e7e8366d32c4616fd6893345f7d82b7            25688 main/binary-amd64/Packages
+ bce53779715222a52e9dc6e968c11ca91ea7edd055c4e0ba62c554e5776ea0bd             6864 main/binary-amd64/Packages.xz
 SHA512:
- b2dc06d534ea574e1def8ad39b316dd9f9ab609aaca6b1d9bbe8a4e83d08e938edda28f5378d71d7346455ec4b1015ec249b2fb4fcc5639a69ecb96f50f68c1a            13033 main/binary-amd64/Packages
- 0b0b6eb7699ebf5d6c721db39bc6fe909fe925b8ddf61b24fa4b68c42ab1e1a1c1bb3ae439eedaa7722bb9101488242aabcfdef5837a97e4eb134d311a027f12             4940 main/binary-amd64/Packages.xz
+ 03c758e7b0bb8c823c1ca18f8c1faa925c03326300faea51f5c15116f00b621e7c71e41cc44c7d42a92ce7cd6e9941db6463d7ffaa601761c91a0a01b2f7571e            25688 main/binary-amd64/Packages
+ 27141d4556a6609d8b063b28901683d3103fc897144fc5474101fdadd97a4917147080df89681269ccd45f30e6900b5609970ded5ed2ad42fbf56f058f6451fb             6864 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS1txl8hoITaj3HtmU+tt1sOW5IegUCayX9QAAKCRA+tt1sOW5I
-ejpbAP0UmnyN9j6DPtIg3mpgGCXEYfi0n4ASeiekAFCY8N/usgEAn43ucdHcouih
-K6uph02ETr0vEytKyHUuug0IrB6jcAM=
-=dWvK
+iHUEARYKAB0WIQS1txl8hoITaj3HtmU+tt1sOW5IegUCayto0gAKCRA+tt1sOW5I
+ehbjAQC4p3c9maNjoX430R4vBqeHI3TrGOV8lnpESW8ZKeMaFQEArFORG6JkPV11
+eDlAhCL9czIwY23P6dd0jBhRnESXnAg=
+=HJLr
 -----END PGP SIGNATURE-----

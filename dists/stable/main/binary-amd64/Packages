@@ -17,6 +17,25 @@ Description: RIVEN package repository key and source
  The public key that signs RIVEN's apt repository and its apt source entry
  (disabled until the build names a repository address).
 
+Package: riven-archive-keyring
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 15
+Filename: pool/main/riven-archive-keyring_1.0.0~rc1_all.deb
+Size: 2232
+MD5sum: 33cc4359b523e4f3c2a534d5761a63a1
+SHA1: 7ede2bf6fa9732463a7866ffdcab0bea08da01d5
+SHA256: 553d1b2df3e9388e35e2d678905b4285747283ac4e232cb5363f133202c502f1
+SHA512: 207796ec55f5630b57d9749e4ec8bb164bce82d9ad924f3896a4f72ac056a3b4e449c7c17ae828827f77201becb088486c833cc1a62d0529bcaed6496179f834
+Homepage: https://example.invalid/riven
+Description: RIVEN package repository key and source
+ The public key that signs RIVEN's apt repository and its apt source entry
+ (disabled until the build names a repository address).
+
 Package: riven-base
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -42,6 +61,31 @@ Description: RIVEN system identity, privacy and security defaults
  trackers and malware domains blocked on every site), system log limits, the initramfs
  defaults and the helpers the installer runs inside the new system.
 
+Package: riven-base
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 141
+Depends: base-files, initramfs-tools, nftables, systemd-zram-generator
+Filename: pool/main/riven-base_1.0.0~rc1_all.deb
+Size: 26636
+MD5sum: e650dcae6148384c1787e0e0898c68ff
+SHA1: 6dd467f0987e99c8a81f4f77996feddc9b3d420a
+SHA256: b88f321828d2344082da861d97388acff9139d698c3138b3a731dc5be6a90202
+SHA512: 4946af4730c2daed6ccb04d216bb68c417fec8ef83bcdd8747a869359e8c387dc923840666881046fa28f4cf5ce611ff76489f28f65d8929a700b5da0ee968ed
+Homepage: https://example.invalid/riven
+Description: RIVEN system identity, privacy and security defaults
+ Identifies the system as RIVEN Linux (/usr/lib/os-release, diverted from
+ base-files; console banner in /etc/issue.d), and sets RIVEN's defaults: a firewall that blocks incoming
+ connections (riven-firewall.service), kernel hardening and gaming settings
+ (sysctl), Wi-Fi MAC and IPv6 address privacy (NetworkManager), the Firefox
+ (firefox-esr) policy: no telemetry, HTTPS-only and uBlock Origin always on (ads,
+ trackers and malware domains blocked on every site), system log limits, the initramfs
+ defaults and the helpers the installer runs inside the new system.
+
 Package: riven-control
 Architecture: amd64
 Version: 1.0.0~public~beta1+repair12
@@ -63,6 +107,27 @@ Description: RIVEN Control Center
  Settings for the RIVEN desktop: system, appearance, environments, display, sound,
  network, Bluetooth, power, task manager, storage, services and backup & recovery.
 
+Package: riven-control
+Architecture: amd64
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 18639
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-particles, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick-dialogs, python3, pkexec, curl, tar, udisks2, flatpak, libnss3, nftables, iproute2, rsync, qml6-module-qtmultimedia, libqt6multimedia6
+Recommends: riven-recovery, libkscreen-bin, pulseaudio-utils, network-manager, power-profiles-daemon, brightnessctl, rfkill, bluez
+Filename: pool/main/riven-control_1.0.0~rc1_amd64.deb
+Size: 3043256
+MD5sum: cc66958e0e19d2f391d3b19aee25732c
+SHA1: 79b57c096367854352a4fc4520a41b5581807358
+SHA256: 5485209df907c3bfbfd8297dcd8c233adf484d54bf15b21223910eed5059886a
+SHA512: 42d5ae67a7458b24b692ee7e5fe259eb478043ff9e83763900795736af8a2ffd15f83b532f1f186d95cb4b07dd961033656eda9b3e4622d5e2404ccc0e9e91e6
+Homepage: https://example.invalid/riven
+Description: RIVEN Control Center
+ Settings for the RIVEN desktop: system, appearance, environments, display, sound,
+ network, Bluetooth, power, task manager, storage, services and backup & recovery.
+
 Package: riven-desktop
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -79,6 +144,27 @@ MD5sum: b86f6b5c580880b6d538cee582a1a4cf
 SHA1: 311fd9d2e4b997055ebc0bf6e79f3291f2295b51
 SHA256: 111bcf57f02a1e7e2f54427467308ecc1d829aeed1ba08a9f424c3c76dac9445
 SHA512: b1afbd564e69595d0aa6098554bd42a242b3f8018d9ac0c42e7e3de0ed22102238aa063b6597bc78ee86ecedf20f651064ad961b1b44eb71e25931cd792124f8
+Homepage: https://example.invalid/riven
+Description: RIVEN Linux desktop (metapackage)
+ Installs everything that makes an RIVEN desktop, including the RIVEN kernel, so
+ that apt keeps all of it up to date.
+
+Package: riven-desktop
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 8
+Depends: riven-base, riven-session, riven-shell, riven-control, riven-theme, riven-security, riven-gaming, riven-recovery, riven-report, riven-archive-keyring, linux-image-riven
+Recommends: linux-headers-riven, firefox-esr
+Filename: pool/main/riven-desktop_1.0.0~rc1_all.deb
+Size: 1700
+MD5sum: ecc05ee6fd465be502f9d5bb61268b8a
+SHA1: bd2899aed507f387bca8a2ea25ed2b10cff23d20
+SHA256: b242022dfa29e44b2c1eabeaac5515ecbd41c6c17352252d0eb7c0eac1de31cf
+SHA512: 9ea81659c863cfd2716df9da5ef1bed7f2b77cd1d2caaa0bb296d98ddc43d5ca4ba864ffd1a2ae1d97384485c802dff91196f33ba02a646559903e1ee0f606b0
 Homepage: https://example.invalid/riven
 Description: RIVEN Linux desktop (metapackage)
  Installs everything that makes an RIVEN desktop, including the RIVEN kernel, so
@@ -108,6 +194,30 @@ Description: RIVEN Gaming Center back end
  and installs Steam (after the user accepts its licence), Lutris, Wine, Gamescope,
  CoreCtrl or vkBasalt from Debian on request.
 
+Package: riven-gaming
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 142
+Depends: python3, gamemode, mangohud, pkexec, systemd, power-profiles-daemon, vulkan-tools
+Recommends: steam-devices, goverlay
+Filename: pool/main/riven-gaming_1.0.0~rc1_all.deb
+Size: 34900
+MD5sum: 4aa618d87af9d9b78297dc98cb12c5a9
+SHA1: 22c648d829aa1333fa0c34ebc065d72a31085e90
+SHA256: e0517a55fc078819b255659c68cdd05334935497a7053733b9722f64ebb3bb1e
+SHA512: 90f90fb578140a921663dc7bc8283891566bc68fcad744f5dcf44b3cd532975debd0da486382d907f4089dd3500b46905e1dafb5cdd228373ada6ad0383f9a61
+Homepage: https://example.invalid/riven
+Description: RIVEN Gaming Center back end
+ riven-games lists installed games from Steam, Heroic (Epic, GOG) and Lutris and
+ launches them, switches RIVEN game mode (Feral GameMode held on plus the performance
+ power profile), installs GE-Proton for Steam after verifying its SHA-512 checksum,
+ and installs Steam (after the user accepts its licence), Lutris, Wine, Gamescope,
+ CoreCtrl or vkBasalt from Debian on request.
+
 Package: riven-recovery
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -129,6 +239,27 @@ Description: RIVEN snapshots, rollback and snapshot boot
  the initramfs hook that boots a snapshot with a temporary RAM overlay, and the
  polkit action used by the Recovery Center.
 
+Package: riven-recovery
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 52
+Depends: snapper, btrfs-progs, grub2-common, pkexec, initramfs-tools
+Filename: pool/main/riven-recovery_1.0.0~rc1_all.deb
+Size: 8568
+MD5sum: 20ced27a7d1184f211f1217817b10bf7
+SHA1: 888834050654e137405a3c447015dc28d4fa0759
+SHA256: d9c3d5b28b748abd8b3ea80fa8c93a9db8ac87dced8c6281adc9d5d3a6a79de7
+SHA512: 02d894dfd208ecd73d78c2f4017bf5832394d1e84f0dc3f8699c0d9c4ccd29385ecfa3ba86219152487365d29c58a46a28cc24febac628a61aeae94d3c53ade2
+Homepage: https://example.invalid/riven
+Description: RIVEN snapshots, rollback and snapshot boot
+ riven-recovery (create, delete, restore, undo), the "RIVEN snapshots" boot menu,
+ the initramfs hook that boots a snapshot with a temporary RAM overlay, and the
+ polkit action used by the Recovery Center.
+
 Package: riven-report
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -144,6 +275,28 @@ MD5sum: 48883ab4669ea1b839fd1d3a45d0680e
 SHA1: 23dcce48faacfd946e59ea7c4c0490b47a734dc9
 SHA256: 2ae10d3168ef4386d4e716351715a428d829b7298dcd9884ea54cd6255db143a
 SHA512: 9e9281f078869b57dffb664af1488eac15290ad6cfa053d6c8dd8767c6932a46b5078c40464297c191f65080f5f19c37480821203c547cc880a8d2863e9bf727
+Homepage: https://example.invalid/riven
+Description: RIVEN diagnostic report (user-initiated, local only)
+ Collects hardware and system information into one local archive for
+ troubleshooting. Runs only when you start it, makes no network connections and
+ removes personal details (user and host names, MAC and IP addresses, serial
+ numbers, Wi-Fi names) before saving.
+
+Package: riven-report
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 38
+Depends: pkexec, pciutils, usbutils, iproute2, util-linux
+Filename: pool/main/riven-report_1.0.0~rc1_all.deb
+Size: 10340
+MD5sum: b1eb7e8896fc86955630a26c05611155
+SHA1: 54e1c690fa2346e3687a9f9e402a43162eb6548f
+SHA256: a6206f254f6116e272a2daa3444c124f2a8faff31a480eaaa09cffebbf379340
+SHA512: a753a92369a39f38d19d141db62e40ace165a0c0c72784b30c1c30e094f9e73ee528fe661de4316e53c1aa63d9cee827c8f10cb20452ed98ecff639d2c26b728
 Homepage: https://example.invalid/riven
 Description: RIVEN diagnostic report (user-initiated, local only)
  Collects hardware and system information into one local archive for
@@ -177,6 +330,32 @@ Description: RIVEN Security Center back end: malware, crypto-miner and rootkit s
  User timers alert on running crypto-miners and run a weekly quick scan. Nothing
  is uploaded: files and hashes stay on the computer.
 
+Package: riven-security
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 169
+Depends: init-system-helpers (>= 1.52), python3, clamav, clamav-freshclam, yara, rkhunter, chkrootkit, iproute2, pkexec, libnotify-bin, konsole
+Recommends: lynis
+Filename: pool/main/riven-security_1.0.0~rc1_all.deb
+Size: 39520
+MD5sum: 561d263211f9596e8402158994568e92
+SHA1: 356bd1e76bac325aeeef9ee329404b59a1e03e0d
+SHA256: 80f73591d4272562121eb79480a5203f945dd6713474e86742cfe5efc7cb6492
+SHA512: 73a6e934865f2f5d6209823bee57e7f6c2c4cd409187094a73164349e5cd03048b5ba7dff7325dadf1680f6722ad41ecd1dc059029de2b3e714a8e7357039611
+Homepage: https://example.invalid/riven
+Description: RIVEN Security Center back end: malware, crypto-miner and rootkit scanner
+ riven-scan scans files with ClamAV and RIVEN's own YARA rules, finds running
+ crypto-miners (known programs, mining-pool connections, deleted or temporary
+ executables), suspicious autostart entries and rootkits (rkhunter, chkrootkit), and
+ quarantines, restores or deletes what it finds. riven-tools installs the RIVEN
+ Security Toolkit (Nmap, John the Ripper, Wireshark, Hashcat and more) from Debian.
+ User timers alert on running crypto-miners and run a weekly quick scan. Nothing
+ is uploaded: files and hashes stay on the computer.
+
 Package: riven-session
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -192,6 +371,26 @@ MD5sum: a3c3d2ca3dd1784e48c0e5433e491dbb
 SHA1: c97b4ef3394aa685a2885621c4526262b335cfc5
 SHA256: 2c3397e0aeb8dd7d8205459a7ef395a8858d9fe1244f5c6f95ade28dcbc35018
 SHA512: 456d53c3db00921f2e36a481747f9637bb769e272897bcf90cf2f8b794ef70161d81ef02290ba501fe6b9dbe1922aef8b391a94ceb4b8059cbfbfc37ea64ef05
+Homepage: https://example.invalid/riven
+Description: RIVEN desktop session (KWin + RIVEN Shell)
+ The Wayland session started by the login screen, RIVEN's KWin, KDE and SDDM
+ defaults, the application menu definition and RIVEN's lock screen.
+
+Package: riven-session
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 2955
+Depends: dconf-gsettings-backend | gsettings-backend, riven-shell, riven-theme, kwin-wayland, kwin-common, kwin-data, kwin-style-breeze, xwayland, sddm, dbus-user-session, polkit-kde-agent-1, xdg-desktop-portal-kde, plasma-integration, libkscreenlocker6, qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtcore, fonts-inter, util-linux, python3-dbus, python3-gi, network-manager, wpasupplicant, rfkill
+Filename: pool/main/riven-session_1.0.0~rc1_all.deb
+Size: 132000
+MD5sum: 888d530c96561b2c0998ba1ab10a93a1
+SHA1: e2b9a10aff6d9cffe7a4a55d6e15e41506eb9136
+SHA256: 7359447b2ded52d51e35d5992d13a6518abbd5976ad21aab6ed5302ecc22406b
+SHA512: 290271da88b409f00f93460b15a736ec2df083be7cc7a0f2098c0791d4d74cbb82a63361cac24e2c02941ac4d915b1e21b416396cc9f58eb815e5c10396fbd3c
 Homepage: https://example.invalid/riven
 Description: RIVEN desktop session (KWin + RIVEN Shell)
  The Wayland session started by the login screen, RIVEN's KWin, KDE and SDDM
@@ -218,6 +417,27 @@ Description: RIVEN Shell, the RIVEN desktop
  Draws the RIVEN desktop on KWin: living wallpaper and widgets, dock and taskbar,
  launcher, quick settings, notification server and centre, on-screen display.
 
+Package: riven-shell
+Architecture: amd64
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 6923
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6globalaccel6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkwaylandclient6 (>= 4:6.1.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), qt6-wayland, qt6-svg-plugins, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-particles, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick-dialogs, kwin-wayland, systemd
+Recommends: riven-session, riven-theme
+Filename: pool/main/riven-shell_1.0.0~rc1_amd64.deb
+Size: 1651204
+MD5sum: 64730840d755d3242a8a49dca94df388
+SHA1: e6a08ab333a2702ee6c4bd86d955689ebb1eba99
+SHA256: c8e13b1a1259e35bfe0cc0555411fa69f19ea398a50a319e0bed0d11e5f377fa
+SHA512: a547e70b968ab5ba2f84046401171c49091d12da17fe944a7e2716c76bf157ed78491cd8fea61fb889a50e7bbaf86568f44fed67aed58ba360c699503a739b84
+Homepage: https://example.invalid/riven
+Description: RIVEN Shell, the RIVEN desktop
+ Draws the RIVEN desktop on KWin: living wallpaper and widgets, dock and taskbar,
+ launcher, quick settings, notification server and centre, on-screen display.
+
 Package: riven-theme
 Architecture: all
 Version: 1.0.0~public~beta1+repair12
@@ -233,6 +453,26 @@ MD5sum: e67e8cf6b2a31f3e0e73b62706b2f217
 SHA1: 5ad8318d2544541f36da64d09fdbb151c9270aa3
 SHA256: ac71384454440543d55ea7ba4014ef4564c70327e7f48d699f27518bcb8b4ddd
 SHA512: 4aa253aa2f26c33416b099745df74ce2f96b517352d9ec9bff06e4d96dc40abf1640031502f7e4c80b04e77893c64ac0b38ad1f00d019dda78d249fdefbc50b4
+Homepage: https://example.invalid/riven
+Description: RIVEN artwork: boot splash, login, GRUB theme, sounds, icons and fonts
+ Plymouth boot animation, SDDM login theme, GRUB theme, synthesised system sounds,
+ the RIVEN icon, colour schemes and the Space Grotesk display font (SIL OFL 1.1).
+
+Package: riven-theme
+Architecture: all
+Version: 1.0.0~rc1
+Priority: optional
+Section: x11
+Source: riven
+Maintainer: RIVEN Linux <riven@example.invalid>
+Installed-Size: 88655
+Recommends: plymouth, sddm
+Filename: pool/main/riven-theme_1.0.0~rc1_all.deb
+Size: 84061684
+MD5sum: 0120fdecf4140147f46462e657e7d2c8
+SHA1: 6b888cae6757d440f685168217966ef7bbc41d8f
+SHA256: 6f2df97c0efcebea9c15557bad8c60c6503ca7985eee4da054b346211b1bb19e
+SHA512: dc21f2560933a1611612705e71b15dcb8769eecdde71bebe5991c74acb0ac284b874e8732b7046930087591a64dcf12f4f2040d2d74ec8afd0d177dd8d50cfaa
 Homepage: https://example.invalid/riven
 Description: RIVEN artwork: boot splash, login, GRUB theme, sounds, icons and fonts
  Plymouth boot animation, SDDM login theme, GRUB theme, synthesised system sounds,
